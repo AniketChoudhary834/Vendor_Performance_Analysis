@@ -1,0 +1,54 @@
+INFO:root:Total Time = 1.6689300537109375e-06
+INFO:root:*****.ipynb_checkpoints inserted to database*****
+INFO:root:*****Inserting begin_inventory.csv to database*****
+INFO:root:shape = (206529, 9)
+INFO:root:         InventoryId  Store          City  Brand                  Description   Size  onHand  Price   startDate
+0  1_HARDERSFIELD_58      1  HARDERSFIELD     58  Gekkeikan Black & Gold Sake  750mL       8  12.99  2024-01-01
+1  1_HARDERSFIELD_60      1  HARDERSFIELD     60       Canadian Club 1858 VAP  750mL       7  10.99  2024-01-01
+2  1_HARDERSFIELD_62      1  HARDERSFIELD     62     Herradura Silver Tequila  750mL       6  36.99  2024-01-01
+3  1_HARDERSFIELD_63      1  HARDERSFIELD     63   Herradura Reposado Tequila  750mL       3  38.99  2024-01-01
+4  1_HARDERSFIELD_72      1  HARDERSFIELD     72         No. 3 London Dry Gin  750mL       6  34.99  2024-01-01
+INFO:root:Total Time = 0.6909768581390381
+INFO:root:*****begin_inventory.csv inserted to database*****
+INFO:root:*****Inserting end_inventory.csv to database*****
+INFO:root:shape = (224489, 9)
+INFO:root:         InventoryId  Store          City  Brand                  Description   Size  onHand  Price     endDate
+0  1_HARDERSFIELD_58      1  HARDERSFIELD     58  Gekkeikan Black & Gold Sake  750mL      11  12.99  2024-12-31
+1  1_HARDERSFIELD_62      1  HARDERSFIELD     62     Herradura Silver Tequila  750mL       7  36.99  2024-12-31
+2  1_HARDERSFIELD_63      1  HARDERSFIELD     63   Herradura Reposado Tequila  750mL       7  38.99  2024-12-31
+3  1_HARDERSFIELD_72      1  HARDERSFIELD     72         No. 3 London Dry Gin  750mL       4  34.99  2024-12-31
+4  1_HARDERSFIELD_75      1  HARDERSFIELD     75    Three Olives Tomato Vodka  750mL       7  14.99  2024-12-31
+INFO:root:Total Time = 0.9234788417816162
+INFO:root:*****end_inventory.csv inserted to database*****
+INFO:root:*****Inserting purchases.csv to database*****
+INFO:root:shape = (2372474, 16)
+INFO:root:           InventoryId  Store  Brand                   Description  ... PurchasePrice  Quantity Dollars  Classification
+0    69_MOUNTMEND_8412     69   8412     Tequila Ocho Plata Fresno  ...         35.71         6  214.26               1
+1     30_CULCHETH_5255     30   5255  TGI Fridays Ultimte Mudslide  ...          9.35         4   37.40               1
+2    34_PITMERDEN_5215     34   5215  TGI Fridays Long Island Iced  ...          9.41         5   47.05               1
+3  1_HARDERSFIELD_5255      1   5255  TGI Fridays Ultimte Mudslide  ...          9.35         6   56.10               1
+4    76_DONCASTER_2034     76   2034     Glendalough Double Barrel  ...         21.32         5  106.60               1
+
+[5 rows x 16 columns]
+INFO:root:Total Time = 12.87949013710022
+INFO:root:*****purchases.csv inserted to database*****
+INFO:root:*****Inserting purchase_prices.csv to database*****
+INFO:root:shape = (12261, 9)
+INFO:root:   Brand                  Description  Price   Size Volume  Classification  PurchasePrice  VendorNumber                   VendorName
+0     58  Gekkeikan Black & Gold Sake  12.99  750mL    750               1           9.28          8320  SHAW ROSS INT L IMP LTD    
+1     62     Herradura Silver Tequila  36.99  750mL    750               1          28.67          1128  BROWN-FORMAN CORP          
+2     63   Herradura Reposado Tequila  38.99  750mL    750               1          30.46          1128  BROWN-FORMAN CORP          
+3     72         No. 3 London Dry Gin  34.99  750mL    750               1          26.11          9165  ULTRA BEVERAGE COMPANY LLP 
+4     75    Three Olives Tomato Vodka  14.99  750mL    750               1          10.94          7245  PROXIMO SPIRITS INC.       
+INFO:root:Total Time = 0.28605103492736816
+INFO:root:*****purchase_prices.csv inserted to database*****
+INFO:root:*****Inserting vendor_invoice.csv to database*****
+INFO:root:shape = (5543, 10)
+INFO:root:   VendorNumber                   VendorName InvoiceDate  PONumber      PODate     PayDate  Quantity    Dollars  Freight Approval
+0           105  ALTAMAR BRANDS LLC           2024-01-04      8124  2023-12-21  2024-02-16         6     214.26     3.47      NaN
+1          4466  AMERICAN VINTAGE BEVERAGE    2024-01-07      8137  2023-12-22  2024-02-21        15     140.55     8.57      NaN
+2           388  ATLANTIC IMPORTING COMPANY   2024-01-09      8169  2023-12-24  2024-02-16         5     106.60     4.61      NaN
+3           480  BACARDI USA INC              2024-01-12      8106  2023-12-20  2024-02-05     10100  137483.78  2935.20      NaN
+4           516  BANFI PRODUCTS CORP          2024-01-07      8170  2023-12-24  2024-02-12      1935   15527.25   429.20      NaN
+INFO:root:Total Time = 0.0502777099609375
+INFO:root:*****vendor_invoice.csv inserted to database*****
